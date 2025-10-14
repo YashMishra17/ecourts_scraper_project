@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+    {
+      "name": "Run eCourts Scraper",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/ecourts_scraper.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--pdf-list",
+        "pdfs.txt",
+        "--download-pdfs",
+        "--out-dir",
+        "ecourts_output"
+      ]
+    }
+  ]
+}

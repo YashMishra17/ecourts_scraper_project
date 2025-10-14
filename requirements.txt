@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+pdfminer.six
+tqdm
+pytest
+hypothesis
+flake8
+bandit
+safety
